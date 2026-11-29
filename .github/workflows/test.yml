@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Setup OSS CAD Suite
         uses: YosysHQ/setup-oss-cad-suite@v4
+        with:
+          version: '2026-11-24'
 
       - name: Run tests
         run: make -j$(nproc) test
